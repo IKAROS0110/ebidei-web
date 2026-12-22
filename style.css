@@ -51,6 +51,7 @@ details[open] summary:after{content:"−"}
 details p{padding-bottom:16px}
 details{border-top:1px solid var(--line)}
 article details{margin-top:24px;border-color:#44495c}
+.rules{display:inline-flex;margin-top:22px;font-size:14px;padding:0 17px;height:46px}
 article summary{padding-bottom:0}
 article details[open] summary{padding-bottom:15px}
 .games,ol{padding:0;display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin:32px 0 0;list-style:none;font-size:15px}
