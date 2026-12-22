@@ -1,30 +1,87 @@
-
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="えびでぃ鯖公式サイト。Minecraft統合版でサバイバル・人狼を楽しもう！"><title>えびでぃ鯖 | 公式サイト</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;600;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#fff9ed;--fg:#2b3d31;--orange:#f88748;--line:#e8e2d4;--muted:#69776d}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--fg);font-family:'Noto Sans JP',sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.container{max-width:1120px;width:calc(100% - 40px);margin:auto}header{position:sticky;top:0;background:#fff9edf2;border-bottom:1px solid var(--line);backdrop-filter:blur(15px);z-index:3}header .container{display:flex;align-items:center;gap:30px;min-height:74px}.logo{font-size:22px;font-weight:900;white-space:nowrap}.logo i{font-style:normal;background:#ffe3c6;padding:7px;border-radius:12px}.nav{margin-left:auto;display:flex;gap:24px;font-size:13px;font-weight:900}.nav a:hover{color:#dc662d}.button{display:inline-flex;justify-content:center;align-items:center;padding:13px 25px;border-radius:14px;background:var(--orange);color:white;font-weight:900;box-shadow:0 7px 0 #df672c;transition:.2s}.button:hover{transform:translateY(3px);box-shadow:0 4px 0 #df672c}.button.light{background:white;color:var(--fg);box-shadow:0 7px 0 #e9dfcf}.menu{display:none;border:0;background:transparent;font-size:27px;cursor:pointer;margin-left:auto}.hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#fffaed,#f3f9ec);padding:110px 0 92px}.hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#e8dfc54d 1px,transparent 1px),linear-gradient(90deg,#e8dfc54d 1px,transparent 1px);background-size:40px 40px}.hero-grid{position:relative;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:34px}.badge{display:inline-block;background:#ffedd7;color:#c06837;font-weight:900;font-size:12px;border-radius:100px;padding:6px 14px;letter-spacing:1px}.hero h1{font-size:clamp(38px,5.3vw,68px);line-height:1.3;margin:21px 0;letter-spacing:-2px}.hero h1 span{color:#eb7b3b}.hero p{font-weight:600;color:var(--muted);max-width:570px}.actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:33px}.hero-art{position:relative;background:#ffffffad;border:3px solid white;box-shadow:0 18px 45px #b79c6e33;border-radius:36px;min-height:330px;display:grid;place-items:center}.hero-art:before{content:'';position:absolute;width:220px;height:220px;background:#f7dfa7;transform:rotate(18deg);border-radius:42px}.shrimp{font-size:140px;position:relative;animation:bob 3.5s ease-in-out infinite;filter:drop-shadow(0 14px 8px #74501d36)}@keyframes bob{50%{transform:translateY(-16px) rotate(5deg)}}.sticker{position:absolute;background:white;border:1px solid var(--line);padding:10px 13px;border-radius:15px;font-size:12px;font-weight:900;box-shadow:0 10px 25px #765b3833}.sticker.top{top:28px;left:22px}.sticker.bottom{bottom:26px;right:19px}.highlights{position:relative;margin-top:-30px;display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.highlight,.card,.news,.step{background:white;border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 25px #77694b12;padding:25px}.highlight strong{font-size:20px;display:block}.highlight small{color:var(--muted)}section{padding:85px 0}.eyebrow{font-family:'DotGothic16',sans-serif;color:#c96838;font-weight:bold}h2{font-size:clamp(27px,3.5vw,39px);margin:3px 0 12px;line-height:1.4}.lead{color:var(--muted);margin-top:0;margin-bottom:33px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card .icon{font-size:42px;background:#fff6e6;display:inline-block;padding:9px;border-radius:18px}.card h3{font-size:21px;margin:14px 0 5px}.card p,.step p{font-size:14px;color:var(--muted);margin:0}.cream{background:#f7f5e9}.news{display:flex;align-items:center;gap:20px;margin-bottom:13px}.news b{color:#d16d39;min-width:95px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step .number{font-family:'DotGothic16',sans-serif;font-size:42px;color:#eb8c53}.step h3{margin:8px 0}.join{background:#ffe0b2;text-align:center;border-radius:35px;padding:65px 20px}.join h2{font-size:clamp(29px,4vw,45px)}.join p{color:#796144;margin-bottom:28px}.join .button{background:#345040;box-shadow:0 7px 0 #223d2c}.faq details{background:white;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:18px 22px}.faq summary{font-weight:900;cursor:pointer}.faq p{color:var(--muted)}footer{border-top:1px solid var(--line);color:var(--muted);padding:25px 0;font-size:12px}.footer-wrap{display:flex;justify-content:space-between;gap:12px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
-@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--bg);padding:22px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.menu{display:block}.hero{padding-top:70px}.hero-art{min-height:260px}.cards,.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.container{width:calc(100% - 28px)}.hero h1{font-size:41px}.hero-art{min-height:225px}.shrimp{font-size:115px}.highlights,.cards,.steps{grid-template-columns:1fr}.highlights{gap:10px}.highlight{padding:15px 20px}.news{align-items:flex-start;flex-direction:column;gap:6px}section{padding:60px 0}.footer-wrap{flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-.hero-art{overflow:hidden;aspect-ratio:16/10;min-height:0!important}.hero-art:before{display:none}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}.hero-art .sticker{z-index:2}
-/* 画像の外側でふわふわ動くラベル */
-.hero-art{overflow:visible;margin:38px 0;border-radius:36px}
-.hero-photo{border-radius:33px}
-.hero-art .sticker{position:absolute;z-index:2;white-space:nowrap;animation:labelFloat 3.6s ease-in-out infinite}
-.hero-art .sticker.top{top:auto;bottom:calc(100% + 10px);left:0;right:auto}
-.hero-art .sticker.bottom{bottom:auto;top:calc(100% + 10px);right:0;left:auto;animation-delay:-1.8s}
-@keyframes labelFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@media(max-width:560px){.hero-art{margin:45px 0}.hero-art .sticker{font-size:12px}}
-@media(prefers-reduced-motion:reduce){.hero-art .sticker{animation:none!important}}
-</style></head><body>
-<header><div class="container"><a class="logo" href="#home"><i>🦐</i> えびでぃ鯖</a><button class="menu" aria-label="メニューを開く" aria-expanded="false" id="toggle">☰</button><nav class="nav" id="nav"><a href="#about">ABOUT</a><a href="#games">GAMES</a><a href="#news">NEWS</a><a href="#guide">GUIDE</a><a href="#faq">FAQ</a><a href="#join">JOIN</a></nav></div></header>
-<main><div class="hero" id="home"><div class="container hero-grid"><div><div class="badge">🎮 GAME COMMUNITY SERVER</div><h1>遊びがつながる。<br><span>仲間がふえる。</span><br>えびでぃ鯖。</h1><p>いろんなゲームで！！ 初めての人も、いつもの仲間も。みんなで遊べるコミュニティへようこそ。</p><div class="actions"><a class="button" href="https://discord.gg/8JSaEwVkJ5" target="_blank" rel="noopener noreferrer">🦐 Discordに参加 ↗</a><a class="button light" href="#games">ゲームを見る ↓</a></div></div><div class="hero-art"><span class="sticker top">🟢 新しい仲間を募集中！</span><img class="hero-photo" src="hero.webp" alt="マインクラフトの街並みとえびでぃ鯖の仲間たち"><span class="sticker bottom">🎮 一緒に遊ぼう！</span></div></div></div>
-<div class="container highlights"><div class="highlight"><strong>🎮 統合版対応</strong><small>スマホ・Switch・PS・PC</small></div><div class="highlight"><strong>🧡 初心者歓迎</strong><small>初めてでも気軽に参加できる！</small></div><div class="highlight"><strong>🏹 オリジナル企画</strong><small>自作人狼などを開催</small></div></div>
-<section id="about"><div class="container reveal"><span class="eyebrow">ABOUT US</span><h2>えびでぃ鯖って？</h2><p class="lead">ゲームをきっかけに、新しい友達が見つかる場所。</p><div class="cards"><div class="card"><span class="icon">🤝</span><h3>みんなで楽しく</h3><p>Discordで仲間と交流しながら、ゲームを一緒に楽しめるコミュニティです。</p></div><div class="card"><span class="icon">🧱</span><h3>マイクラ統合版</h3><p>スマホやゲーム機、PCなど、さまざまな環境のプレイヤーが参加できます。</p></div><div class="card"><span class="icon">✨</span><h3>新しい遊び方</h3><p>サーバーオリジナルの人狼やイベントなど、いろんな企画を楽しもう！</p></div></div></div></section>
-<section class="cream" id="games"><div class="container reveal"><span class="eyebrow">GAME CONTENTS</span><h2>遊べるゲーム</h2><p class="lead">今日は何して遊ぶ？ いろいろなゲームを仲間と楽しもう！</p><div class="cards"><article class="card"><span class="icon">🧱</span><h3>Minecraft</h3><p>統合版を中心に、サバイバルや自作の弓PvP人狼、建築、冒険を楽しもう！</p></article><article class="card"><span class="icon">🎮</span><h3>ROBRUN</h3><p>仲間と一緒にプレイして盛り上がろう！</p></article><article class="card"><span class="icon">🎯</span><h3>APEX</h3><p>仲間とチームを組んで、バトルロイヤルを楽しもう！</p></article><article class="card"><span class="icon">🃏</span><h3>デュエプレ</h3><p>デュエル・マスターズ プレイスで対戦やデッキについての交流を楽しもう！</p></article><article class="card"><span class="icon">🏹</span><h3>自作マイクラ人狼</h3><p>オリジナルの役職やアイテム、弓PvPなどを取り入れた統合版人狼！</p></article><article class="card"><span class="icon">🎉</span><h3>その他のゲーム・イベント</h3><p>ここにないゲームも大歓迎！ Discordで仲間を募集して、いろいろなゲームを楽しもう。</p></article></div></div></section>
-<section id="news"><div class="container reveal"><span class="eyebrow">NEWS</span><h2>お知らせ</h2><p class="lead">イベントの詳しい案内はDiscordをチェック！</p><div class="news"><b>📣 NEWS</b><span>えびでぃ鯖の公式ホームページを開設しました！</span></div><div class="news"><b>🎮 EVENT</b><span>マイクラ人狼やサバイバルの参加募集はDiscordでご案内します。</span></div></div></section>
-<section class="cream" id="guide"><div class="container reveal"><span class="eyebrow">HOW TO JOIN</span><h2>参加方法</h2><p class="lead">3ステップで参加できます！</p><div class="steps"><div class="step"><span class="number">01</span><h3>Discordに参加</h3><p>招待リンクからえびでぃ鯖のDiscordに入ろう！</p></div><div class="step"><span class="number">02</span><h3>ルールをチェック</h3><p>サーバーの案内を読んで、必要なロールを付けよう。</p></div><div class="step"><span class="number">03</span><h3>みんなで遊ぼう</h3><p>気になる企画や募集に参加して楽しく遊ぼう！</p></div></div></div></section>
-<section id="faq"><div class="container reveal"><span class="eyebrow">FAQ</span><h2>よくある質問</h2><div class="faq"><details><summary>初心者でも参加できますか？</summary><p>もちろん！ 初心者の方も歓迎しています。</p></details><details><summary>どんな機種から参加できますか？</summary><p>主にMinecraft統合版向けの活動です。企画ごとの対応機種はDiscordでご確認ください。</p></details><details><summary>イベント予定はどこで確認できますか？</summary><p>Discordのお知らせや募集チャンネルでご案内します。</p></details></div></div></section>
-<section id="join"><div class="container reveal"><div class="join"><span class="eyebrow">JOIN OUR COMMUNITY</span><h2>さあ、一緒に遊ぼう！ 🦐</h2><p>新しい仲間も、いつもの仲間も。<br>えびでぃ鯖で楽しい時間を過ごそう！</p><a class="button" href="https://discord.gg/8JSaEwVkJ5" target="_blank" rel="noopener noreferrer">Discordサーバーに参加 ↗</a></div></div></section></main><footer><div class="container footer-wrap"><span>© <span id="year"></span> えびでぃ鯖</span><span>非公式のMinecraftコミュニティです。Mojang / Microsoftとは関係ありません。</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();const toggle=document.getElementById('toggle'),nav=document.getElementById('nav');toggle.addEventListener('click',()=>{const opened=nav.classList.toggle('open');toggle.textContent=opened?'✕':'☰';toggle.setAttribute('aria-expanded',String(opened))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.textContent='☰';toggle.setAttribute('aria-expanded','false')}));if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'));</script></body></html>
-
-
-
-
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>えびでぃ鯖 | えびでぃ人狼・ゲームコミュニティ</title>
+<meta name="description" content="えびでぃ鯖はMinecraft統合版を中心に遊ぶDiscordコミュニティ。オリジナルのえびでぃ人狼、カジュアル人狼と人狼RPGの遊び方、参加方法を紹介します。">
+<meta name="theme-color" content="#10131c">
+<meta property="og:image" content="https://ikaros0110.github.io/ebidei-web/hero.webp">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="shrimp" viewBox="0 0 32 28">
+<path fill="#ff6959" d="M1 3h7v2h5v2h9V5h4V3h4v4h-3v3h-3v3h4v8h-4v3h-7v-3h4v-3h-9v-2H7v-3H4v-3H1V8h8V7H6V5H1zM17 21v4h-3v2H8v-4h3v-4z"/>
+<path fill="#ffb18a" d="M9 8h7v2H9zm10 1h3v3h-3zm4 5h3v3h-3zm-9 0h4v2h-4z"/>
+<path fill="#161722" d="M9 11h3v3H9z"/>
+</symbol>
+<symbol id="discord" viewBox="0 0 24 20"><path fill="currentColor" fill-rule="evenodd" d="M5 2 9 1l1 2h4l1-2 4 1q4 5 4 13l-5 3-2-2 2-2q-6 3-12 0l2 2-2 2-5-3Q1 7 5 2M6 10a2 2.4 0 1 0 4 0 2 2.4 0 1 0-4 0m8 0a2 2.4 0 1 0 4 0 2 2.4 0 1 0-4 0"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><svg aria-hidden="true"><use href="#shrimp"/></svg>えびでぃ鯖</a>
+<nav id="nav" aria-label="メイン"><a href="#about">鯖について</a><a href="#jinro">えびでぃ人狼</a><a href="#games">ゲーム一覧</a><a href="#guide">参加方法</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="https://discord.gg/8JSaEwVkJ5" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Discordに参加 <span>↗</span></a>
+<button id="menu" aria-label="メニュー" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="home">
+<section id="about">
+<img class="cover" src="hero.webp" alt="夕暮れのマイクラの街で手を振るえびでぃ鯖の仲間たち" fetchpriority="high">
+<div class="wrap intro">
+<div class="tag">EBIDEI GAME COMMUNITY</div>
+<h1>遊びがつながる。<br>仲間がふえる<span>。</span></h1>
+<p>マイクラ統合版を中心に遊ぶえびでぃ鯖。<br>Discordで仲間を探そう。初参加も大歓迎！</p>
+<div class="actions"><a class="btn" href="https://discord.gg/8JSaEwVkJ5" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Discordに参加 <span>↗</span></a><a class="btn more" href="#jinro">人狼の遊び方 <span>↓</span></a></div>
+</div>
+</section>
+<section class="wrap feature" id="jinro">
+<div class="tag">ORIGINAL GAME</div>
+<h2>えびでぃ人狼</h2>
+<p>さっきまで一緒にいた仲間が、人狼かもしれない。会話と弓の腕で勝負する、えびでぃ鯖オリジナルの統合版人狼。</p>
+<div class="switch" hidden><button aria-pressed="true" aria-controls="casual">カジュアル人狼</button><button aria-pressed="false" aria-controls="rpg">人狼RPG</button></div>
+<article id="casual">
+<div><small>01　/　CASUAL</small><h3>誰を信じて、誰を撃つ？</h3>
+<p>役職を確認したら、弓を手にマップを探索。村人陣営は仲間と目撃情報を照らし合わせて人狼を探そう。人狼は村人のふりをして、相手が一人になる瞬間を狙おう。</p>
+<details><summary>役職とアイテムの使い方</summary><p>市民なら「誰とどこですれ違ったか」を覚えておこう。預言者や霊媒師の話と照らし合わせると、怪しい行動を絞り込めるよ。</p><p>ランダム配布でリターンビーコンを引いたら、探索前に安全な場所を記録。もう一度使うか、10秒経つとその場所に戻れるよ。</p></details></div>
+</article>
+<article id="rpg">
+<div><small>02　/　WEREWOLF RPG</small><h3>昼に集まり、夜を生き抜け。</h3>
+<p>夜はスケルトンを倒してエメラルドを集めよう。商人から弓矢やポーションを買い、朝になったら昨夜の行動を仲間と確認。人狼のほかに、独自の勝利条件を持つ第三陣営にも注意！</p>
+<details><summary>役職と買い物のコツ</summary><p>人狼陣営の科学者は夜に即死薬を調合。直撃させる必要があるので、相手が足を止めた瞬間が狙い目。第三陣営の成金はエメラルドを50個貯めると単独勝利！</p><p>スピードのスプラッシュポーションは通常エメラルド5個。足元に投げると12秒間加速するよ。半径3ブロック以内の相手も速くなるので、距離を取ってから使おう。</p></details></div>
+</article>
+</section>
+<section id="games" class="wrap"><div class="tag">GAMES</div><h2>みんなで遊べるゲーム</h2>
+<div class="games"><div><b>Minecraft</b>統合版で建築・冒険・サバイバル。<a href="#jinro">えびでぃ人狼も遊べます ↗</a></div><div><b>ROBRUN</b>仲間を誘って一緒にプレイ！</div><div><b>APEX</b>チームを組んでバトルロイヤルに挑戦。</div><div><b>デュエプレ</b>対戦相手を探したり、デッキを相談したり。</div></div></section>
+<section id="guide" class="wrap"><div class="tag">HOW TO JOIN</div><h2>参加方法</h2>
+<ol><li><b>Discordに参加</b>招待リンクからえびでぃ鯖へ。</li><li><b>ルールを確認</b>案内に沿って必要なロールを付けよう。</li><li><b>遊びたい企画に参加</b>募集を確認して、参加の意思を伝えよう。</li></ol>
+<p id="news"><strong>お知らせ</strong>　人狼の開催日時やサバイバルの募集はDiscordでご案内します。</p></section>
+<section id="faq" class="wrap"><div class="tag">FAQ</div><h2>よくある質問</h2>
+<details><summary>人狼が初めてでも参加できますか？</summary><p>もちろん！ まずはカジュアル人狼がおすすめです。参加するときに初めてだと伝えてください。</p></details>
+<details><summary>どの機種で遊べますか？</summary><p>えびでぃ人狼はMinecraft統合版向けです。スマホ・Switch・PlayStation・PCなど、対応機種は各企画の募集をご確認ください。</p></details>
+<details><summary>一覧にないゲームの仲間も探せますか？</summary><p>はい。Discordで遊びたいゲームの仲間を募集できます。ミニゲームやイベントのお知らせもチェックしてみてください。</p></details>
+</section>
+<section id="join" class="wrap"><h2>えびでぃ鯖で一緒に遊ぼう！</h2><a class="btn" href="https://discord.gg/8JSaEwVkJ5" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Discordに参加 <span>↗</span></a></section>
+</main>
+<footer class="wrap">© えびでぃ鯖　 Minecraftの非公式コミュニティです。Mojang / Microsoftとは関係ありません。</footer>
+<script>
+const menu=document.querySelector('#menu'),nav=document.querySelector('nav');
+function setMenu(open){
+  menu.setAttribute('aria-expanded',String(open));
+  nav.classList.toggle('open',open);
+  menu.textContent=open?'×':'☰';
+}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+const modes=document.querySelectorAll('.switch button');
+function choose(id){
+  for(const button of modes){
+    const target=button.getAttribute('aria-controls');
+    button.setAttribute('aria-pressed',String(target===id));
+    document.getElementById(target).hidden=target!==id;
+  }
+}
+for(const button of modes)button.onclick=()=>choose(button.getAttribute('aria-controls'));
+document.querySelector('.switch').hidden=false;
+choose(location.hash==='#rpg'?'rpg':'casual');
+</script></body></html>
