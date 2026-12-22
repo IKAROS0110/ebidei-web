@@ -52,6 +52,7 @@ details p{padding-bottom:16px}
 details{border-top:1px solid var(--line)}
 article details{margin-top:24px;border-color:#44495c}
 .rules{display:inline-flex;margin-top:22px;font-size:14px;padding:0 17px;height:46px}
+#gacha{margin-top:38px;padding-top:16px;border-top:1px solid var(--line)}
 .guide-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .guide-links .btn{margin:0;font-size:14px;padding:0 17px;height:46px}
 @media(max-width:760px){.guide-links .btn{width:100%}}
